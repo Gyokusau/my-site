@@ -6,7 +6,7 @@ draft = false
 vertical = true
 ShowToc = true
 tags = ["皇室", "神道"]
-description = "宮城遥拝の時奏上用可也"
+description = "宮城遥拝の時奏上用可也。天皇陛下のことを現御神とし、宮城遥拝を神社遥拝に準ずる形に試しき"
 +++
 
 先づ修祓、二拝して祓詞奏上

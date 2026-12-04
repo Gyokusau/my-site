@@ -3,25 +3,28 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://localhost:1313/my-site/tags/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/my-site/</loc>
+    <lastmod>2026-11-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/my-site/tags/%E7%A5%9D%E8%A9%9E/</loc>
+    <lastmod>2026-11-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/my-site/shinto/</loc>
+    <lastmod>2026-11-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/my-site/tags/%E7%A5%9E%E9%81%93/</loc>
+    <lastmod>2026-11-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/my-site/shinto/katorijingu_joikigan/</loc>
+    <lastmod>2026-11-10T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/my-site/shinto/kyujouyouhaishi/</loc>
     <lastmod>2026-11-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/my-site/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/my-site/tags/%E7%9A%87%E5%AE%A4/</loc>
     <lastmod>2026-11-06T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/my-site/shinto/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/my-site/tags/%E7%A5%9E%E9%81%93/</loc>
-    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/my-site/tags/%E7%A5%9D%E8%A9%9E/</loc>
-    <lastmod>2026-10-22T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/my-site/tools/norito-kumihan/</loc>
     <lastmod>2026-10-22T00:00:00+00:00</lastmod>
@@ -41,7 +44,13 @@
     <loc>http://localhost:1313/my-site/kanbun/</loc>
     <lastmod>2026-10-20T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/my-site/kanbun/shin-kai-hentai-ron-jo/</loc>
+    <lastmod>2026-10-13T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/my-site/kanbun/oukaron/</loc>
+    <lastmod>2026-10-13T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/my-site/tags/%E8%AB%96%E8%BF%B0/</loc>
     <lastmod>2026-10-13T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/my-site/tags/%E8%BF%B0%E6%87%90/</loc>
