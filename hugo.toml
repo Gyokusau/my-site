@@ -30,7 +30,7 @@ pageRef = "/kanbun"
 weight = 30
 
 [[menus.main]]
-name = "短歌"
+name = "和歌"
 pageRef = "/tanka"
 weight = 40
 
