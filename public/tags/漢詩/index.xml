@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>漢詩 on 玉藻文庫</title>
+    <link>http://localhost:1313/my-site/tags/%E6%BC%A2%E8%A9%A9/</link>
+    <description>Recent content in 漢詩 on 玉藻文庫</description>
+    <generator>Hugo</generator>
+    <language>ja-JP</language>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/my-site/tags/%E6%BC%A2%E8%A9%A9/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>五言絶句・拜湯島聖堂</title>
+      <link>http://localhost:1313/my-site/kanbun/hai-yushima-seido/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/my-site/kanbun/hai-yushima-seido/</guid>
+      <description>&lt;p&gt;湯島聖堂を拝し、所感を五言絶句に詠ず。&lt;/p&gt;
+&lt;div class=&#34;text-versions&#34;&gt;
+
+
+&lt;section class=&#34;text-version&#34; data-label=&#34;原文&#34; data-missing=&#34;false&#34;&gt;
+  &lt;h2 class=&#34;text-version-heading&#34;&gt;原文&lt;/h2&gt;
+  &lt;p&gt;登橋瞻聖號&lt;br&gt;
+俯嘆茗溪流&lt;br&gt;
+孔廟斯文在&lt;br&gt;
+乘桴到八洲&lt;/p&gt;
+
+&lt;/section&gt;
+
+
+&lt;section class=&#34;text-version&#34; data-label=&#34;書き下し文&#34; data-missing=&#34;false&#34;&gt;
+  &lt;h2 class=&#34;text-version-heading&#34;&gt;書き下し文&lt;/h2&gt;
+  &lt;p&gt;橋に登りて聖號を瞻、&lt;br&gt;
+俯して茗溪の流れを嘆ず。&lt;br&gt;
+孔廟に斯文在り、&lt;br&gt;
+桴に乘りて八洲に到る。&lt;/p&gt;
+
+&lt;/section&gt;
+
+
+
+&lt;/div&gt;
+
+&lt;h2 id=&#34;自注&#34;&gt;自注&lt;/h2&gt;
+&lt;p&gt;聖號：聖橋と湯島聖堂、兩者の名を兼ねて稱す。&lt;/p&gt;
+&lt;p&gt;茗溪：御茶ノ水附近を流るる神田川の雅稱。&lt;/p&gt;
+&lt;p&gt;八洲：我が國の古稱。&lt;/p&gt;
+&lt;p&gt;轉句は『論語』子罕篇の「天之未喪斯文也」に、結句は公冶長篇の「道不行、乘桴浮于海」に據る。&lt;/p&gt;
+&lt;p&gt;夫子自らは海を渡らざりしも、その道は海を越え、八洲の地にまで傳はれり。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

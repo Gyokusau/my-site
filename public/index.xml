@@ -6,13 +6,53 @@
     <description>Recent content on 玉藻文庫</description>
     <generator>Hugo</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/my-site/index.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>五言絶句・拜湯島聖堂</title>
+      <link>http://localhost:1313/my-site/kanbun/hai-yushima-seido/</link>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/my-site/kanbun/hai-yushima-seido/</guid>
+      <description>&lt;p&gt;湯島聖堂を拝し、所感を五言絶句に詠ず。&lt;/p&gt;
+&lt;h2 id=&#34;本文&#34;&gt;本文&lt;/h2&gt;
+&lt;div class=&#34;text-versions&#34;&gt;
+
+
+&lt;section class=&#34;text-version&#34; data-label=&#34;原文&#34; data-missing=&#34;false&#34;&gt;
+  &lt;h2 class=&#34;text-version-heading&#34;&gt;原文&lt;/h2&gt;
+  &lt;p&gt;登橋瞻聖號&lt;br&gt;
+俯嘆茗溪流&lt;br&gt;
+孔廟斯文在&lt;br&gt;
+乘桴到八洲&lt;/p&gt;
+
+&lt;/section&gt;
+
+
+&lt;section class=&#34;text-version&#34; data-label=&#34;書き下し文&#34; data-missing=&#34;false&#34;&gt;
+  &lt;h2 class=&#34;text-version-heading&#34;&gt;書き下し文&lt;/h2&gt;
+  &lt;p&gt;橋に登りて聖號を瞻、&lt;br&gt;
+俯して茗溪の流れを嘆ず。&lt;br&gt;
+孔廟に斯文在り、&lt;br&gt;
+桴に乘りて八洲に到る。&lt;/p&gt;
+
+&lt;/section&gt;
+
+
+
+&lt;/div&gt;
+
+&lt;h2 id=&#34;自注&#34;&gt;自注&lt;/h2&gt;
+&lt;p&gt;聖號：聖橋と湯島聖堂、兩者の名を兼ねて稱す。&lt;/p&gt;
+&lt;p&gt;茗溪：御茶ノ水附近を流るる神田川の雅稱。&lt;/p&gt;
+&lt;p&gt;八洲：我が國の古稱。&lt;/p&gt;
+&lt;p&gt;轉句は『論語』子罕篇の「天之未喪斯文也」に、結句は公冶長篇の「道不行、乘桴浮于海」に據る。&lt;/p&gt;
+&lt;p&gt;夫子自らは海を渡らざりしも、その道は海を越え、八洲の地にまで傳はれり。&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>晴れの日を恋ひて</title>
-      <link>http://localhost:1313/my-site/tanka/untitled-asa-okite/</link>
+      <link>http://localhost:1313/my-site/tanka/asa-okite/</link>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/my-site/tanka/untitled-asa-okite/</guid>
+      <guid>http://localhost:1313/my-site/tanka/asa-okite/</guid>
       <description>&lt;p&gt;徒に過ぐる日々を憂ひ、心の晴るる日を待ちわびて詠める。&lt;/p&gt;
 &lt;p&gt;&lt;span style=&#34;display: inline-block; white-space: nowrap;&#34;&gt;&lt;ruby&gt;朝&lt;rp&gt;（&lt;/rp&gt;&lt;rt&gt;あさ&lt;/rt&gt;&lt;rp&gt;）&lt;/rp&gt;&lt;/ruby&gt;&lt;/span&gt;&lt;span style=&#34;display: inline-block; white-space: nowrap;&#34;&gt;&lt;ruby&gt;起&lt;rp&gt;（&lt;/rp&gt;&lt;rt&gt;お&lt;/rt&gt;&lt;rp&gt;）&lt;/rp&gt;&lt;/ruby&gt;&lt;/span&gt;きて&lt;br&gt;
 &lt;span style=&#34;display: inline-block; white-space: nowrap;&#34;&gt;&lt;ruby&gt;虚&lt;rp&gt;（&lt;/rp&gt;&lt;rt&gt;むな&lt;/rt&gt;&lt;rp&gt;）&lt;/rp&gt;&lt;/ruby&gt;&lt;/span&gt;しき&lt;span style=&#34;display: inline-block; white-space: nowrap;&#34;&gt;&lt;ruby&gt;日々&lt;rp&gt;（&lt;/rp&gt;&lt;rt&gt;ひび&lt;/rt&gt;&lt;rp&gt;）&lt;/rp&gt;&lt;/ruby&gt;&lt;/span&gt;を&lt;br&gt;
