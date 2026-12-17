@@ -3,12 +3,21 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://localhost:1313/my-site/tags/</loc>
-    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-15T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/my-site/tanka/asa-okite/</loc>
-    <lastmod>2026-12-08T00:00:00+00:00</lastmod>
+    <loc>http://localhost:1313/my-site/kanbun/hai-yushima-seido/</loc>
+    <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/my-site/tags/%E6%BC%A2%E8%A9%A9/</loc>
+    <lastmod>2026-12-15T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/my-site/</loc>
+    <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/my-site/kanbun/</loc>
+    <lastmod>2026-12-15T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/my-site/tanka/asa-okite/</loc>
     <lastmod>2026-12-08T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/my-site/tanka/</loc>
@@ -24,9 +33,6 @@
     <lastmod>2026-12-04T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/my-site/tags/%E6%BC%A2%E6%96%87/</loc>
-    <lastmod>2026-12-04T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/my-site/kanbun/</loc>
     <lastmod>2026-12-04T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/my-site/tags/%E8%AB%96%E8%BF%B0/</loc>
@@ -86,8 +92,6 @@
     <loc>http://localhost:1313/my-site/categories/</loc>
   </url><url>
     <loc>http://localhost:1313/my-site/tanka/mi-no-nochi-mo/</loc>
-  </url><url>
-    <loc>http://localhost:1313/my-site/kanbun/hai-yushima-seido/</loc>
   </url><url>
     <loc>http://localhost:1313/my-site/photos/</loc>
   </url><url>

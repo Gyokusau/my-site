@@ -6,8 +6,15 @@
     <description>Recent content on 玉藻文庫</description>
     <generator>Hugo</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/my-site/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>青春四季賦</title>
+      <link>http://localhost:1313/my-site/kanbun/seishun-shiki-fu/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/my-site/kanbun/seishun-shiki-fu/</guid>
+      <description>青春四季賦の原文と書き下し文。</description>
+    </item>
     <item>
       <title>五言絶句・拜湯島聖堂</title>
       <link>http://localhost:1313/my-site/kanbun/hai-yushima-seido/</link>
