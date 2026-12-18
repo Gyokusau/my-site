@@ -3,7 +3,7 @@ title = "晴れの日を恋ひて"
 author = "玉藻秀樹"
 tags = ["述懐", "長歌"]
 date = '2026-12-08'
-draft = true
+draft = false
 vertical = true
 ShowToc = false
 +++
